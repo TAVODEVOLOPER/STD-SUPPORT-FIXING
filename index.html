@@ -3,6 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#12426b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Soportes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="icons/favicon-64.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <title>Buscador de soportes · TAG → soporte, fixing y materiales</title>
 <style>
 :root{--bg:#f3f5f8;--card:#fff;--ink:#14202e;--mut:#5d6b7c;--line:#dde3ea;--pri:#12426b;--pri2:#1b6aa5;--acc:#e8f1fa;--warn:#9a5b00;--warnbg:#fff4e0;--bad:#b3261e;--ok:#1b7a43}
@@ -155,6 +164,7 @@ st.addEventListener('pointermove',e=>{if(!P.has(e.pointerId))return;const o=P.ge
 ['pointerup','pointercancel'].forEach(n=>st.addEventListener(n,e=>{P.delete(e.pointerId)}));
 st.addEventListener('dblclick',()=>zoom(2));
 search(); $('#q').focus();
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
 </body>
 </html>
