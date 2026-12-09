@@ -1,4 +1,4 @@
-Sube TODO el contenido de esta carpeta a la raiz del repositorio (sobrescribe index.html y data.js):
- index.html, data.js, manifest.json, sw.js y la carpeta icons (arrastrala entera).
-Despues, abre la web desde el movil: Android/Chrome -> menu (3 puntos) -> "Instalar aplicacion";
-iPhone/Safari -> Compartir -> "Anadir a pantalla de inicio".
+Sube estos archivos a la raiz del repositorio, sobrescribiendo los anteriores:
+index.html, sw.js, manifest.json, data.js y la carpeta icons.
+Las imagenes .webp y los PDF que ya subiste no cambian.
+Despues cierra y vuelve a abrir la app (o actualiza la pagina dos veces) para que el movil cargue la nueva version.
